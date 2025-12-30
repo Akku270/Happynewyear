@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 90%;
+    max-width: 380px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #ff3366;
+}
+
+.name {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.text {
+    font-size: 16px;
+    color: #444;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    font-size: 16px;
+    background: #ff3366;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff0033;
+}
+
+#sorryBox {
+    display: none;
+    margin-top: 20px;
+    font-size: 15px;
+    color: #333;
+}
+
+h2 {
+    color: #ff3366;
+    margin-top: 15px;
+}
